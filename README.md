@@ -7,7 +7,7 @@ extrae, corre, y al cerrar deja la máquina como la encontró.
 
 ## Descarga
 
-**[NeonEmpaxer.exe v2.3.14](https://github.com/USUARIO/REPO/releases/download/v2.3.14/NeonEmpaxer.exe)**
+**[NeonEmpaxer.exe v2.3.14](https://github.com/Infinity-JAMG/NeonEmpaxer/releases/download/v2.3.14/NeonEmpaxer.exe)**
 (2.160.640 bytes)
 
 - SHA-256: `0f8a3b68b20e95133a468641e3de6227a5f0bdc9b64248b47102e07d640ebb50`
