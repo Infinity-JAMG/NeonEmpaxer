@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Empaxer — Generador de portables NSIS</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 40px 20px;
+    background: #050805; color: #d7e8d7;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    display: flex; justify-content: center;
+  }
+  main { max-width: 640px; width: 100%; }
+  h1 {
+    margin: 0; font-size: 2.4rem; letter-spacing: .5px;
+    color: #00ff66; text-shadow: 0 0 18px rgba(0,255,102,.45);
+  }
+  .sub { color: #8fb98f; margin: 6px 0 28px; }
+  .card {
+    border: 1px solid rgba(0,255,102,.35); border-radius: 12px;
+    padding: 22px; background: rgba(0,255,102,.04);
+  }
+  .ver { color: #8fb98f; font-size: .95rem; margin-bottom: 14px; }
+  a.btn {
+    display: inline-block; padding: 14px 28px; border-radius: 10px;
+    background: #00cc52; color: #021207; font-weight: 700;
+    text-decoration: none; font-size: 1.1rem;
+  }
+  a.btn:hover { background: #00ff66; }
+  code { color: #9fe8b4; word-break: break-all; font-size: .85rem; }
+  h2 { color: #00ff66; font-size: 1.15rem; margin: 30px 0 10px; }
+  ul { margin: 0; padding-left: 20px; line-height: 1.65; }
+  .warn {
+    border-left: 3px solid #ffcc00; padding: 10px 14px;
+    background: rgba(255,204,0,.06); margin-top: 22px; line-height: 1.55;
+  }
+  footer { color: #6f8f6f; margin-top: 36px; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Neon Empaxer</h1>
+  <p class="sub">Generador de portables NSIS — convierte cualquier programa en un
+  portable de un solo exe: extrae, corre, y al cerrar deja la máquina como la encontró.</p>
+
+  <div class="card">
+    <div class="ver">Versión 2.3.14 · 2.160.640 bytes · Windows 64 bits · sin instalador ni dependencias</div>
+    <a class="btn" href="https://github.com/USUARIO/REPO/releases/download/v2.3.14/NeonEmpaxer.exe">Descargar NeonEmpaxer.exe</a>
+    <p style="margin:16px 0 0">SHA-256:<br><code>0f8a3b68b20e95133a468641e3de6227a5f0bdc9b64248b47102e07d640ebb50</code></p>
+  </div>
+
+  <div class="warn">
+    <strong>Aviso de Windows:</strong> el exe no está firmado, así que SmartScreen
+    puede mostrar «Windows protegió tu PC / editor desconocido». Es normal con
+    cualquier programa sin firma: dale a <strong>Más información</strong> →
+    <strong>Ejecutar de todas formas</strong>. Comprueba el SHA-256 de arriba
+    para verificar que el archivo es el bueno.
+  </div>
+
+  <h2>Qué hace</h2>
+  <ul>
+    <li>Tres modos: SFX portable, Launcher y Setup con asistente.</li>
+    <li>Arrastrar y soltar un exe o carpeta y el proyecto se arma solo, con su icono.</li>
+    <li>Archivos por destino, registro (.reg) con respaldo y restauración al cerrar,
+        DLL/OCX y drivers temporales, firewall y hosts que se deshacen al cerrar.</li>
+    <li>Menú de inicio para portables con varios exes, con icono por botón y bandeja del sistema.</li>
+    <li>Abrir con archivo: arrastra un archivo sobre el portable cerrado y se abre con el programa.</li>
+    <li>Editor de código NSIS en vivo, con el error de compilación marcado en su línea.</li>
+    <li>Español e inglés, un solo exe ligero sin DLL.</li>
+  </ul>
+
+  <footer>Neon Empaxer © Infinity JAMG. El compilador NSIS y las librerías incrustadas
+  (NSIS, Dear ImGui, miniz, nsProcess) son de licencia libre y pertenecen a sus autores.</footer>
+</main>
+</body>
+</html>
